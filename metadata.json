@@ -1,0 +1,6 @@
+{
+  "name": "아이꿈 컬러링북 생성기",
+  "description": "아이들을 위한 맞춤형 인쇄용 색칠공부 책 생성기. 주제와 이름을 입력하면 4장의 색칠 페이지와 커버가 포함된 PDF가 생성됩니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
